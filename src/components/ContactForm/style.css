@@ -1,0 +1,60 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.form label {
+  margin: 12px 0 4px;
+  font-weight: 600;
+}
+
+.form input,
+.form textarea {
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form textarea {
+  resize: vertical;
+}
+
+.form .invalid {
+  border-color: #d93025;
+}
+
+.form button {
+  margin-top: 20px;
+  padding: 12px;
+  font: inherit;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.error {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #d93025;
+}
+
+.success {
+  margin: 12px 0 0;
+  text-align: center;
+  color: #188038;
+}
